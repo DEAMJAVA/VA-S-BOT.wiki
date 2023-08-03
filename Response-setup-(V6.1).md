@@ -69,3 +69,4 @@ If the value is set to "all" only if all the words provided in the keywords list
 <br>    "response":"U are looking great!"
 <br>  }
 <br>}
+<br><br>You can also write it in one line like this: {"greetings":{"keywords":["hello", "hi"],"type":"any","caps":false,"response":"Hello how are you, have a nice day!"}}
