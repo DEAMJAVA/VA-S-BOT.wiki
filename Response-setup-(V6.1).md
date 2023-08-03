@@ -1,8 +1,8 @@
-**# CUSTOM RESPONSE SETUP**
+# **CUSTOM RESPONSE SETUP**
 First up info on the custom response feature:
 <br>  The Custom Response Feature was added to VA's BOT on 3/8/2023 in update V6.1
 
-<br><br>How to setup:
+<br><br>**How to setup**:
 <br>Json format for it is like this:-
 <br>{
 <br>"":{
@@ -20,7 +20,7 @@ If the value is set to "all" only if all the words provided in the keywords list
 
 <br><br>In the "caps" the values could be "true" or "false". if the value is set to true it will be case-sensitive and if set to false it will be incase-sensitive.
 
-<br><br>Examples:-
+<br><br>**Examples:-**
 
 <br><br>Greeting response:
 
